@@ -5,6 +5,7 @@ Front-end / full-stack developer in Chișinău, Moldova. In production since 202
 **My products**
 
 - [dinastia.md](https://dinastia.md): a marketplace for pedigree dogs and cats in Moldova. Next.js, Supabase and a Telegram bot. 3,000+ organic Google clicks since the August 2026 launch.
+- [dinastiapets.com](https://dinastiapets.com/ua): the Ukrainian site of the same project, opened in December 2026. Breeders in Ukraine post their dogs and cats there themselves.
 - [goodantshop.md](https://goodantshop.md): an ant farm store. React with SSR prerendering, #1–2 in Google for "buy ants" in Moldova.
 
 **Freelance**
